@@ -27,7 +27,7 @@ jobs:
           dotnet-version: "11.0.x"
       - run: dotnet tool restore
       - run: dotnet tool run docfx docs/docfx.json
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs/_site
 
